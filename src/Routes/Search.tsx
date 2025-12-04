@@ -7,6 +7,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useScroll } from "framer-motion";
 import type { IMovie, IGetMoviesResult } from "../api";
 
+
 const Wrapper = styled.div`
   background: black;
   min-height: 100vh;
