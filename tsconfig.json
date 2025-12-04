@@ -1,0 +1,13 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ],
+  
+  "compilerOptions": {
+    "jsx": "react-jsx",   // ✅ React 17+에서는 react-jsx 권장
+    "types": ["react", "react-dom"]
+  }
+
+}
